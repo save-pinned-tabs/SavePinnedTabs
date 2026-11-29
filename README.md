@@ -40,6 +40,12 @@ Permanent Chromium and Firefox end-to-end tests save a real local HTML file betw
   4. Enable Developer Mode and click "Load Unpacked"
   5. Select the new directory with the extracated zip file
 
+## Website
+
+The static site lives in `website/`. Run `npm ci` and `npm run build` there to produce `website/dist/`.
+
+Chrome, Firefox, and Edge logos are bundled in `website/public/icons/` and served locally, with no runtime dependency on Iconify. The SVGs come from [gilbarbara/logos](https://github.com/gilbarbara/logos); browser trademarks belong to their respective owners.
+
 ## Support Our Work
 
 This project will always be free and open source. If you appreciate it and want to support our work with a donation, please [visit our OpenCollective](https://opencollective.com/save-pinned-tabs). Thank you!
